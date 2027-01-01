@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSC 2027 Science Model Test</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="light a"></div><div class="light b"></div><div class="light c"></div>
+<header class="glass">
+  <strong>SSC 2027 বিজ্ঞান মডেল টেস্ট</strong>
+  <div><span id="timer" class="timer" hidden></span>
+  <button id="theme">আলো / আঁধার</button>
+  <button id="openUpload">প্রশ্ন যোগ করুন</button></div>
+</header>
+<main id="app"></main>
+
+<dialog id="upload" class="glass">
+  <h2>প্রশ্ন যোগ করুন</h2>
+  <label>GitHub token<input type="password" id="token" autocomplete="off"></label>
+  <label>ফাইলে Subject না থাকলে<select id="defSubject"></select></label>
+  <label>CSV ফাইল<input type="file" id="file" accept=".csv"></label>
+  <p><button id="sampleQ">MCQ ও সংক্ষিপ্ত নমুনা</button> <button id="sampleC">CQ নমুনা</button></p>
+  <div id="report" aria-live="polite"></div>
+  <p><button id="publish" class="primary" disabled>Upload করুন</button> <button id="closeUpload">বন্ধ করুন</button></p>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
