@@ -479,4 +479,3 @@ setInterval(() => {
     document.body.append(t); setTimeout(() => t.remove(), 6000);
   }
 }, 1000);
-```[cite: 3]
